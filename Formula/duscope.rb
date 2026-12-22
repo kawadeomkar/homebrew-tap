@@ -18,8 +18,9 @@ class Duscope < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/kawadeomkar/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "4bd72f84e74d999e79a484c144c9b26c23424aa7207f540b0c0b022b0d1fc974"
-    sha256 cellar: :any,                 x86_64_linux: "b8ab89d1e9407d806770bfbe8d646d9afe9291133fdd0af4520671fd6b281745"
+    manifest_sha256 "e37319ae1e6b5e8e87c18a27225406f21b45ab2b7e2dd06cbb148e3ae665d148"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "479775a8a41e4b2e772ea50988f0f6977075bcdeea8da58ba4ededfc977c49da"
+    sha256 cellar: :any,                 x86_64_linux: "dc3185f027ec58526df0abe7f023a0acd49880701d63f9209b03c31c23fe2b8e"
   end
 
   depends_on "rust" => :build
