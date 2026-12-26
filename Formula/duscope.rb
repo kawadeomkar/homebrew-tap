@@ -6,8 +6,8 @@
 class Duscope < Formula
   desc "Fast, queryable disk-usage analyzer with JSON output"
   homepage "https://github.com/kawadeomkar/duscope"
-  url "https://github.com/kawadeomkar/duscope/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "b01813028746bd2019b2bb52c6edb02df5481292e639b6e3a05a14677a9330d2"
+  url "https://github.com/kawadeomkar/duscope/archive/refs/tags/v0.4.1.tar.gz"
+  sha256 "cfd73dde19c07d864655ea6753e95eed49671807591845b44e86ab60b577411a"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/kawadeomkar/duscope.git", branch: "main"
 
